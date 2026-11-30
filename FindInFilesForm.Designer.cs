@@ -229,6 +229,7 @@ namespace FindInFiles {
 			// 
 			// fontDialog
 			// 
+			fontDialog.AllowVerticalFonts = false;
 			fontDialog.ShowApply = true;
 			fontDialog.ShowColor = true;
 			fontDialog.Apply += fontDialog_Apply;

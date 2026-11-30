@@ -235,6 +235,7 @@ namespace FindInFiles {
 		private void selectFontToolStripMenuItem_Click(object sender, EventArgs e) {
 			var font = lineRender.Font;
 			fontDialog.Font = font;
+			fontDialog.Color = Color.Black; // dialog is always in light mode
 			if (fontDialog.ShowDialog(this) == DialogResult.OK) {
 				font = GetSelectedFont();
 				AppSettings.Default.FindResultFont = font;

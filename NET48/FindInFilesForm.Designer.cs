@@ -253,6 +253,7 @@ namespace FindInFiles {
 			// 
 			// fontDialog
 			// 
+			this.fontDialog.AllowVerticalFonts = false;
 			this.fontDialog.ShowApply = true;
 			this.fontDialog.ShowColor = true;
 			this.fontDialog.Apply += new System.EventHandler(this.fontDialog_Apply);
